@@ -21,3 +21,7 @@ Telnet sends credentials in plain text, making it insecure.
 
 ## Result
 Successfully simulated an attack and detected it using SIEM.
+## Screenshots
+
+![Wireshark](./Screenshot-1.png)
+![Telnet](./Screenshot-2.png)
